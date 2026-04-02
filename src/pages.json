@@ -1,0 +1,84 @@
+{
+  "pages": [
+    {
+      "path": "pages/index/index",
+      "style": {
+        "navigationBarTitleText": "首页"
+      }
+    },
+    {
+      "path": "pages/home/index",
+      "style": {
+        "navigationBarTitleText": "首页"
+      }
+    },
+    {
+      "path": "pages/dietary/index",
+      "style": {
+        "navigationBarTitleText": "饮食记录"
+      }
+    },
+    {
+      "path": "pages/blood-sugar/index",
+      "style": {
+        "navigationBarTitleText": "血糖记录"
+      }
+    },
+    {
+      "path": "pages/statistics/index",
+      "style": {
+        "navigationBarTitleText": "健康统计"
+      }
+    },
+    {
+      "path": "pages/food-catalog/index",
+      "style": {
+        "navigationBarTitleText": "食物库"
+      }
+    },
+    {
+      "path": "pages/settings/index",
+      "style": {
+        "navigationBarTitleText": "设置"
+      }
+    }
+  ],
+  "tabBar": {
+    "color": "#999",
+    "selectedColor": "#4285F4",
+    "backgroundColor": "#fff",
+    "borderStyle": "black",
+    "list": [
+      {
+        "pagePath": "pages/home/index",
+        "iconPath": "/static/tab-home.png",
+        "selectedIconPath": "/static/tab-home-active.png",
+        "text": "首页"
+      },
+      {
+        "pagePath": "pages/blood-sugar/index",
+        "iconPath": "/static/tab-blood.png",
+        "selectedIconPath": "/static/tab-blood-active.png",
+        "text": "血糖"
+      },
+      {
+        "pagePath": "pages/dietary/index",
+        "iconPath": "/static/tab-diet.png",
+        "selectedIconPath": "/static/tab-diet-active.png",
+        "text": "饮食"
+      },
+      {
+        "pagePath": "pages/statistics/index",
+        "iconPath": "/static/tab-stats.png",
+        "selectedIconPath": "/static/tab-stats-active.png",
+        "text": "统计"
+      }
+    ]
+  },
+  "globalStyle": {
+    "navigationBarTextStyle": "white",
+    "navigationBarTitleText": "孕期饮食记录",
+    "navigationBarBackgroundColor": "#4285F4",
+    "backgroundColor": "#f5f5f5"
+  }
+}

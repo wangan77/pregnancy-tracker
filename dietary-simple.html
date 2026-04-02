@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>饮食记录测试</title>
+  <style>
+    body {
+      margin: 0;
+      padding: 32px;
+      font-family: Arial, sans-serif;
+      background: #f5f5f5;
+    }
+    .page-title {
+      text-align: center;
+      font-size: 32px;
+      margin-bottom: 24px;
+      color: #333;
+    }
+    .meal-tabs {
+      display: flex;
+      gap: 8px;
+      margin-bottom: 16px;
+    }
+    .tab-item {
+      flex: 1;
+      padding: 8px;
+      background: #4CAF50;
+      color: #fff;
+      text-align: center;
+      cursor: pointer;
+    }
+    .food-item {
+      background: #fff;
+      padding: 16px;
+      margin-bottom: 12px;
+      border-radius: 8px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      cursor: pointer;
+    }
+    .food-item:active {
+      background: #ffe082;
+    }
+  </style>
+</head>
+<body>
+  <h1 class="page-title">饮食记录测试</h1>
+  <div class="meal-tabs">
+    <div class="tab-item">早餐</div>
+    <div class="tab-item">午餐</div>
+    <div class="tab-item">晚餐</div>
+    <div class="tab-item">加餐</div>
+  </div>
+  <div id="app"></div>
+
+  <script type="module">
+    import { createApp, ref } from '/@vite/client'
+    createApp({
+      setup() {
+        const selectedMeal = ref('早餐')
+        const meals = ref([])
+
+        function addFood(name, calories) {
+          const existing = meals.value.find(m => m.name === name)
+          if (existing) {
+            existing.count++
+          } else {
+            meals.value.push({ name, calories, count: 1 })
+          }
+          alert(name + ' 已添加')
+        }
+
+        function removeMeal(meal) {
+          meals.value = meals.value.filter(m => m !== meal)
+        }
+
+        return { selectedMeal, meals, addFood, removeMeal }
+      }
+    }).mount('#app')
+  </script>
+</body>
+</html>
